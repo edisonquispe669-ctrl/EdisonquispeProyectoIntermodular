@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de IP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <main class="page">
+
+    <section class="hero">
+      <div class="left">
+        <div class="school">
+          <img src="file:///C:/Users/USUARIO/Desktop/Proyectoin/chido%20escudo.gif" alt="Logo de la institución">
+          <div>
+            <span>Unidad Educativa</span>
+            <h2>Hispano América</h2>
+          </div>
+        </div>
+
+        <div class="line"></div>
+
+        <h1>
+          Generador<br>
+          <span>de IP</span>
+        </h1>
+
+        <div class="logo-big">
+          <img src="file:///C:/Users/USUARIO/Desktop/Proyectoin/chido%20escudo.gif" alt="Logo de la institución">
+        </div>
+      </div>
+
+      <section class="right">
+
+        <div class="card config-card">
+          <div class="card-title">
+            <span class="icon">⌘</span>
+            <div>
+              <h3>Configuración de IP</h3>
+              <p>Completa los datos para generar el rango de direcciones.</p>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="form-grid">
+            <div class="field clase-field">
+              <label>Clase</label>
+
+              <div class="clases">
+                <label>
+                  <input type="radio" name="clase" value="A">
+                  <span>A</span>
+                </label>
+
+                <label>
+                  <input type="radio" name="clase" value="B">
+                  <span>B</span>
+                </label>
+
+                <label>
+                  <input type="radio" name="clase" value="C">
+                  <span>C</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="field">
+              <label>Rango inicial</label>
+              <input id="rangoInicial" disabled>
+            </div>
+
+            <div class="field">
+              <label>Rango final</label>
+              <input id="rangoFinal" disabled>
+            </div>
+
+            <div class="field ip-field">
+              <label>Dirección IP de red</label>
+
+              <div class="ip-row">
+                <input id="o1" class="octeto" maxlength="3" disabled placeholder="000">
+                <b>.</b>
+                <input id="o2" class="octeto" maxlength="3" disabled placeholder="000">
+                <b>.</b>
+                <input id="o3" class="octeto" maxlength="3" disabled placeholder="000">
+                <b>.</b>
+                <input id="o4" class="octeto" maxlength="3" disabled placeholder="000">
+              </div>
+            </div>
+
+            <div class="field cantidad-field">
+              <label>Cantidad a generar</label>
+              <input id="cantidad" maxlength="4" disabled placeholder="Ej: 10">
+            </div>
+          </div>
+
+          <div class="buttons">
+            <button id="validar" class="btn btn-check" disabled>
+              <span>✓</span>
+              Validar IP
+            </button>
+
+            <button id="generar" class="btn btn-generate" disabled>
+              <span>✦</span>
+              Generar
+            </button>
+
+            <button id="borrar" class="btn btn-clear" disabled>
+              <span>⌫</span>
+              Limpiar
+            </button>
+
+            <button id="salir" class="btn btn-exit">
+              <span>⇢</span>
+              Salir
+            </button>
+          </div>
+        </div>
+
+        <section class="card results-card">
+          <div class="results-head">
+            <div class="title-inline">
+              <span class="icon-list">☰</span>
+              <h3>IP generadas</h3>
+            </div>
+
+            <div id="contador" class="counter">0 resultados</div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Dirección IP</th>
+                  <th>Máscara</th>
+                  <th>Dirección de red</th>
+                  <th>Broadcast</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+
+              <tbody id="tablaResultados">
+                <tr>
+                  <td colspan="6" class="empty">Aún no hay direcciones generadas.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+      </section>
+    </section>
+
+  </main>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
